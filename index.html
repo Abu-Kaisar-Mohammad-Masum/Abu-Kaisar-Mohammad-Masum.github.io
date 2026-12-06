@@ -30,7 +30,7 @@
     /* SVG text — same font stack as body */
     .vclabel {
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 700;
       text-anchor: middle;
       dominant-baseline: middle;
@@ -38,7 +38,7 @@
     }
     .vclabel-sub {
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
-      font-size: 9px;
+      font-size: 10px;
       letter-spacing: .04em;
       text-anchor: middle;
       pointer-events: none;
@@ -46,7 +46,7 @@
     }
     .vilabel {
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
-      font-size: 8px;
+      font-size: 9px;
       text-anchor: middle;
       dominant-baseline: middle;
       pointer-events: none;
@@ -54,7 +54,7 @@
     }
     .vcentre {
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
-      font-size: 11px;
+      font-size: 13px;
       font-weight: 700;
       text-anchor: middle;
       dominant-baseline: middle;
@@ -63,7 +63,7 @@
     }
     .vcentre-sub {
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
-      font-size: 8px;
+      font-size: 9px;
       letter-spacing: .08em;
       text-anchor: middle;
       pointer-events: none;
@@ -72,8 +72,8 @@
 
     /* subtle pulse on centre using site --accent blue */
     @keyframes vpulse {
-      0%   { r: 42; opacity: .4; }
-      100% { r: 64; opacity: 0;  }
+      0%   { r: 30; opacity: .35; }
+      100% { r: 46; opacity: 0;  }
     }
     .vpulse { fill: none; stroke: #2563eb; stroke-width: 1; animation: vpulse 2.8s ease-out infinite; }
     .vpulse:nth-child(2) { animation-delay: 1.4s; }
@@ -1053,8 +1053,8 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
 .page-layout { display:grid; grid-template-columns:230px minmax(0,1fr); gap:48px; align-items:start; padding-top:36px; }
 .profile-sidebar { min-width:0; position:sticky; top:24px; max-height:calc(100vh - 48px); overflow:auto; scrollbar-width:thin; }
 .profile-sidebar .hero { display:block; }
-.profile-sidebar .avatar-wrap { width:178px; height:232px; border-radius:50%; border:1px solid #e5e7eb; padding:5px; background:#fff; margin:0 0 13px; position:relative; }
-.profile-sidebar .avatar { border-radius:50%; object-fit:cover; object-position:center; position:relative; z-index:1; }
+.profile-sidebar .avatar-wrap { width:176px; height:218px; border-radius:22px; border:1px solid #e5e7eb; padding:5px; background:#fff; margin:0 0 13px; position:relative; }
+.profile-sidebar .avatar { border-radius:18px; object-fit:cover; object-position:center; position:relative; z-index:1; }
 .profile-sidebar .avatar-fallback { position:absolute; inset:0; margin:auto; }
 .profile-sidebar .hero-text { min-width:0; padding:0; }
 .profile-sidebar h1 { font-size:20px; line-height:1.25; color:#535b61; margin:0 0 9px; }
@@ -1079,14 +1079,14 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
 .main-content .pubtitle { font-size:16px; }
 .main-content .authors,.main-content .venue { font-size:14px; }
 @media(max-width:1000px){ .masthead {gap:22px;} .site-name {flex-basis:200px;} .page-layout {grid-template-columns:200px minmax(0,1fr);gap:30px;} .main-content .two-col {grid-template-columns:1fr;} }
-@media(max-width:740px){ .container {padding-left:18px;padding-right:18px;} .masthead {flex-direction:column;align-items:flex-start;gap:12px;} .page-layout {display:block;padding-top:24px;} .profile-sidebar {position:static;max-height:none;overflow:visible;margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid #e5e7eb;} .profile-sidebar .hero {display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;} .profile-sidebar .avatar-wrap {width:120px;height:155px;} .profile-sidebar h1 {font-size:19px;} .main-content h2 {font-size:23px;} }
+@media(max-width:740px){ .container {padding-left:18px;padding-right:18px;} .masthead {flex-direction:column;align-items:flex-start;gap:12px;} .page-layout {display:block;padding-top:24px;} .profile-sidebar {position:static;max-height:none;overflow:visible;margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid #e5e7eb;} .profile-sidebar .hero {display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;} .profile-sidebar .avatar-wrap {width:120px;height:148px;border-radius:18px;} .profile-sidebar h1 {font-size:19px;} .main-content h2 {font-size:23px;} }
 @media(max-width:420px){ .profile-sidebar .hero {grid-template-columns:1fr;} .main-content .timeline li {grid-template-columns:72px minmax(0,1fr);} }
 @media(prefers-reduced-motion:reduce){ html {scroll-behavior:auto;} .vpulse {animation:none;} }
 
 </style>
 
 <style id="verified-sidebar-layout">
-@media screen and (min-width:741px){body .page-layout{display:grid!important;grid-template-columns:230px minmax(0,1fr)!important;gap:48px!important;max-width:1440px!important;margin:auto!important;padding:36px 30px!important;align-items:start!important}body .profile-sidebar .hero{display:block!important}body .profile-sidebar .hero-text{min-width:0!important}body .profile-sidebar .avatar-wrap{width:180px!important;height:230px!important;border-radius:50%!important}body .profile-sidebar .avatar{border-radius:50%!important}body .profile-sidebar h1{font-size:21px!important}body .profile-sidebar .links{display:flex!important;flex-direction:column!important;align-items:flex-start!important}body .masthead{display:flex!important;align-items:center!important;justify-content:flex-start!important;max-width:1440px!important}body .masthead .nav{border:0!important;margin:0!important}body .main-content{min-width:0!important}}
+@media screen and (min-width:741px){body .page-layout{display:grid!important;grid-template-columns:230px minmax(0,1fr)!important;gap:48px!important;max-width:1440px!important;margin:auto!important;padding:36px 30px!important;align-items:start!important}body .profile-sidebar .hero{display:block!important}body .profile-sidebar .hero-text{min-width:0!important}body .profile-sidebar .avatar-wrap{width:176px!important;height:218px!important;border-radius:22px!important}body .profile-sidebar .avatar{border-radius:18px!important}body .profile-sidebar h1{font-size:21px!important}body .profile-sidebar .links{display:flex!important;flex-direction:column!important;align-items:flex-start!important}body .masthead{display:flex!important;align-items:center!important;justify-content:flex-start!important;max-width:1440px!important}body .masthead .nav{border:0!important;margin:0!important}body .main-content{min-width:0!important}}
 
 .nav-only{width:100%;justify-content:flex-start;}
 .profile-affiliation{font-weight:700;margin:0 0 2px;color:#334155;}
@@ -1100,11 +1100,12 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
 .profile-sidebar .link-location i,
 .profile-sidebar .link-email i,
 .profile-sidebar .link-scholar i,
+.profile-sidebar .link-cv i,
 .profile-sidebar .link-linkedin i{color:inherit !important;}
 .pdf-badge{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:18px;padding:0 5px;border-radius:4px;background:#b91c1c;color:#fff;font-size:10px;font-weight:700;letter-spacing:.04em;line-height:1;}
-#research-map .venn-wrap,.venn-wrap{max-width:470px !important;}
-@media(max-width:700px){#research-map .venn-wrap,.venn-wrap{max-width:390px !important;}}
-@media(max-width:420px){#research-map .venn-wrap,.venn-wrap{max-width:340px !important;}}
+#research-map .venn-wrap,.venn-wrap{max-width:430px !important;}
+@media(max-width:700px){#research-map .venn-wrap,.venn-wrap{max-width:350px !important;}}
+@media(max-width:420px){#research-map .venn-wrap,.venn-wrap{max-width:310px !important;}}
 
 </style>
 </head>
@@ -1141,8 +1142,8 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
           Ph.D. Candidate | QML | LLMs | HDC
         </p>
 
-        <p class="profile-affiliation">NSF EPSCoR Graduate Research Fellow</p>
-        <p class="profile-affiliation-sub">University of Louisiana at Lafayette</p>
+        <p class="profile-affiliation">NSF EPSCoR Graduate Research Fellow (Summer)</p>
+        <p class="profile-affiliation-sub">GRA/GTA · University of Louisiana at Lafayette</p>
         <div class="links">
           <div class="profile-location link-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Lafayette, LA, USA</span></div>
           <a class="iconlink link-email" href="mailto:c00591145@louisiana.edu?cc=abukaisar24@gmail.com" title="Email (Outlook)">
@@ -1158,7 +1159,7 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
             <span>Google Scholar</span>
           </a>
           <a class="iconlink link-cv" href="Abu_Kaisar_Masum_CV.pdf" target="_blank" rel="noreferrer" title="Curriculum Vitae">
-            <span class="pdf-badge" aria-hidden="true">PDF</span>
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
             <span>CV</span>
           </a>
           <a class="iconlink link-linkedin" href="https://www.linkedin.com/in/abukaisar24/" target="_blank" rel="noreferrer" title="LinkedIn">
@@ -1186,8 +1187,9 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
         <div>
           <h3>Affiliation</h3>
           <ul>
-            <li><b>Role:</b> NSF EPSCoR Graduate Research Fellow</li>
+            <li><b>Role:</b> Graduate Research / Teaching Assistant (GRA/GTA)</li>
             <li><b>University:</b> University of Louisiana at Lafayette</li>
+            <li><b>Summer Fellowship:</b> NSF EPSCoR Graduate Research Fellow</li>
             <li><b>Advisor:</b> Dr. Sercan Aygun</li>
             <li><b>Office:</b> 301 E. Lewis St., James R. Oliver Hall, Room 359, Lafayette, LA 70503, USA</li>
           </ul>
@@ -1221,7 +1223,7 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
             HW   bot-left    cx=228 cy=368 r=145  → green  #16a34a
             LLM  bot-right   cx=412 cy=368 r=145  → amber  #d97706
         -->
-        <svg viewBox="95 65 450 425" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="120 95 400 335" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <radialGradient id="gQML" cx="50%" cy="50%" r="50%">
               <stop offset="0%" stop-color="#2563eb" stop-opacity=".9"/>
@@ -1247,64 +1249,64 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
 
           <!-- QML – top-left -->
           <g class="vgroup">
-            <circle class="vcircle"        cx="228" cy="198" r="118" fill="url(#gQML)"/>
-            <circle class="vcircle-border" cx="228" cy="198" r="118" stroke="#2563eb"/>
-            <text class="vclabel"     x="228" y="157" fill="#2563eb">Quantum</text>
-            <text class="vclabel"     x="228" y="170" fill="#2563eb">Machine Learning</text>
-            <text class="vclabel-sub" x="228" y="184">QML · QIP · QRNG</text>
+            <circle class="vcircle"        cx="230" cy="182" r="96" fill="url(#gQML)"/>
+            <circle class="vcircle-border" cx="230" cy="182" r="96" stroke="#2563eb"/>
+            <text class="vclabel"     x="230" y="146" fill="#2563eb">Quantum</text>
+            <text class="vclabel"     x="230" y="162" fill="#2563eb">Machine Learning</text>
+            <text class="vclabel-sub" x="230" y="178">QML · QIP · QRNG</text>
           </g>
 
           <!-- HDC – top-right -->
           <g class="vgroup">
-            <circle class="vcircle"        cx="412" cy="198" r="118" fill="url(#gHDC)"/>
-            <circle class="vcircle-border" cx="412" cy="198" r="118" stroke="#dc2626"/>
-            <text class="vclabel"     x="412" y="157" fill="#dc2626">Hyperdimensional</text>
-            <text class="vclabel"     x="412" y="170" fill="#dc2626">Computing</text>
-            <text class="vclabel-sub" x="412" y="184">HDC · VSA · ReRAM</text>
+            <circle class="vcircle"        cx="390" cy="182" r="96" fill="url(#gHDC)"/>
+            <circle class="vcircle-border" cx="390" cy="182" r="96" stroke="#dc2626"/>
+            <text class="vclabel"     x="390" y="146" fill="#dc2626">Hyperdimensional</text>
+            <text class="vclabel"     x="390" y="162" fill="#dc2626">Computing</text>
+            <text class="vclabel-sub" x="390" y="178">HDC · VSA · ReRAM</text>
           </g>
 
           <!-- HW – bottom-left -->
           <g class="vgroup">
-            <circle class="vcircle"        cx="228" cy="368" r="118" fill="url(#gHW)"/>
-            <circle class="vcircle-border" cx="228" cy="368" r="118" stroke="#16a34a"/>
-            <text class="vclabel"     x="228" y="392" fill="#16a34a">Hardware-Efficient</text>
-            <text class="vclabel"     x="228" y="405" fill="#16a34a">AI</text>
-            <text class="vclabel-sub" x="228" y="419">Edge · Low-Power · tinyML</text>
+            <circle class="vcircle"        cx="230" cy="330" r="96" fill="url(#gHW)"/>
+            <circle class="vcircle-border" cx="230" cy="330" r="96" stroke="#16a34a"/>
+            <text class="vclabel"     x="230" y="348" fill="#16a34a">Hardware-Efficient</text>
+            <text class="vclabel"     x="230" y="364" fill="#16a34a">AI</text>
+            <text class="vclabel-sub" x="230" y="380">Edge · Low-Power · tinyML</text>
           </g>
 
           <!-- LLM – bottom-right -->
           <g class="vgroup">
-            <circle class="vcircle"        cx="412" cy="368" r="118" fill="url(#gLLM)"/>
-            <circle class="vcircle-border" cx="412" cy="368" r="118" stroke="#d97706"/>
-            <text class="vclabel"     x="412" y="397" fill="#d97706">LLM &amp; NLP</text>
-            <text class="vclabel-sub" x="412" y="411">BERT · Fine-Tuning</text>
-            <text class="vclabel-sub" x="412" y="423">Benchmarking</text>
+            <circle class="vcircle"        cx="390" cy="330" r="96" fill="url(#gLLM)"/>
+            <circle class="vcircle-border" cx="390" cy="330" r="96" stroke="#d97706"/>
+            <text class="vclabel"     x="390" y="352" fill="#d97706">LLM &amp; NLP</text>
+            <text class="vclabel-sub" x="390" y="368">BERT · Fine-Tuning</text>
+            <text class="vclabel-sub" x="390" y="384">Benchmarking</text>
           </g>
 
           <!-- ── Intersection labels ── -->
-          <text class="vilabel" x="320" y="186">Quantum-HDC</text>
+          <text class="vilabel" x="310" y="182">Quantum-HDC</text>
 
-          <text class="vilabel" x="218" y="281">Quantum</text>
-          <text class="vilabel" x="218" y="291">Edge</text>
+          <text class="vilabel" x="220" y="244">Quantum</text>
+          <text class="vilabel" x="220" y="258">Edge</text>
 
-          <text class="vilabel" x="422" y="281">HD</text>
-          <text class="vilabel" x="422" y="291">Inference</text>
+          <text class="vilabel" x="398" y="244">HD</text>
+          <text class="vilabel" x="398" y="258">Inference</text>
 
-          <text class="vilabel" x="320" y="381">Efficient LLM</text>
+          <text class="vilabel" x="310" y="342">Efficient LLM</text>
 
-          <text class="vilabel" x="279" y="316">Quantum NLP</text>
-          <text class="vilabel" x="361" y="316">HD Hardware</text>
+          <text class="vilabel" x="276" y="291">Quantum NLP</text>
+          <text class="vilabel" x="344" y="291">HD Hardware</text>
 
           <!-- ── Centre ── -->
-          <circle class="vpulse" cx="320" cy="283"/>
-          <circle class="vpulse" cx="320" cy="283"/>
-          <ellipse cx="320" cy="283" rx="52" ry="46" fill="url(#gCtr)"/>
+          <circle class="vpulse" cx="310" cy="250"/>
+          <circle class="vpulse" cx="310" cy="250"/>
+          <ellipse cx="310" cy="250" rx="38" ry="34" fill="url(#gCtr)"/>
           <!-- centre border using site --line color -->
-          <ellipse cx="320" cy="283" rx="52" ry="46" fill="none"
+          <ellipse cx="310" cy="250" rx="38" ry="34" fill="none"
                    stroke="rgba(15,23,42,.18)" stroke-width="1" stroke-dasharray="4 3"/>
-          <text class="vcentre"     x="320" y="276">Hardware-Aware</text>
-          <text class="vcentre"     x="320" y="290">Emerging AI</text>
-          <text class="vcentre-sub" x="320" y="304">CORE THESIS</text>
+          <text class="vcentre"     x="310" y="242">Hardware-Aware</text>
+          <text class="vcentre"     x="310" y="256">Emerging AI</text>
+          <text class="vcentre-sub" x="310" y="270">CORE THESIS</text>
         </svg>
       </div>
 
