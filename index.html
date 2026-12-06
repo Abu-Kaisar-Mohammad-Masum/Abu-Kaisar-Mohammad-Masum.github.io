@@ -1086,7 +1086,7 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
 </style>
 
 <style id="verified-sidebar-layout">
-@media screen and (min-width:741px){body .page-layout{display:grid!important;grid-template-columns:230px minmax(0,1fr)!important;gap:48px!important;max-width:1440px!important;margin:auto!important;padding:36px 30px!important;align-items:start!important}body .profile-sidebar .hero{display:block!important}body .profile-sidebar .hero-text{min-width:0!important}body .profile-sidebar .avatar-wrap{width:176px!important;height:218px!important;border-radius:18px!important}body .profile-sidebar .avatar{border-radius:18px!important}body .profile-sidebar h1{font-size:21px!important}body .profile-sidebar .links{display:flex!important;flex-direction:column!important;align-items:flex-start!important}body .masthead{display:flex!important;align-items:center!important;justify-content:flex-start!important;max-width:1440px!important}body .masthead .nav{border:0!important;margin:0!important}body .main-content{min-width:0!important}}
+@media screen and (min-width:741px){body .page-layout{display:grid!important;grid-template-columns:270px minmax(0,1fr)!important;gap:48px!important;max-width:1440px!important;margin:auto!important;padding:36px 30px!important;align-items:start!important}body .profile-sidebar .hero{display:block!important}body .profile-sidebar .hero-text{min-width:0!important}body .profile-sidebar .avatar-wrap{width:176px!important;height:218px!important;border-radius:18px!important}body .profile-sidebar .avatar{border-radius:18px!important}body .profile-sidebar h1{font-size:21px!important}body .profile-sidebar .links{display:flex!important;flex-direction:column!important;align-items:flex-start!important}body .masthead{display:flex!important;align-items:center!important;justify-content:flex-start!important;max-width:1440px!important}body .masthead .nav{border:0!important;margin:0!important}body .main-content{min-width:0!important}}
 
 .nav-only{width:100%;justify-content:flex-start;}
 .profile-affiliation{font-weight:700;margin:0 0 2px;color:#334155;}
@@ -1121,7 +1121,7 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
 #research-map .vilabel{font-size:6.7px;}
 #research-map .vcentre{font-size:9px;}
 #research-map .vcentre-sub{font-size:6.5px;}
-@media screen and (min-width:741px){body .masthead{padding-left:308px!important;padding-right:30px!important;}}
+@media screen and (min-width:741px){body .masthead{padding-left:348px!important;padding-right:30px!important;}}
 @media screen and (max-width:740px){body .masthead{padding-left:18px!important;padding-right:18px!important;}}
 
 /* Remove section dividers and the profile photograph frame. */
@@ -1140,42 +1140,36 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
 }
 .profile-sidebar { border-bottom: none !important; }
 </style>
-<style id="readable-typography">
-/* Larger, readable academic portfolio typography */
-body { font-size:18px; line-height:1.6; }
-body .profile-sidebar h1 { font-size:24px !important; line-height:1.25; }
-.profile-sidebar .subtitle,
-.profile-sidebar .profile-affiliation,
-.profile-sidebar .profile-affiliation-sub,
-.profile-sidebar .links { font-size:15px; }
-.profile-sidebar .links i { font-size:16px; }
-.masthead .nav a { font-size:16px; }
-.main-content h2 { font-size:28px; }
-.main-content h3 { font-size:20px; }
-.main-content .timeline li,
-.main-content .timeline .item { font-size:16px; }
-.main-content .timeline .date { font-size:14px; }
-.main-content .timeline li { grid-template-columns:100px minmax(0,1fr); }
-.main-content .pubtitle { font-size:18px; }
-.main-content .authors, .main-content .venue { font-size:16px; }
-.pub-year-heading { font-size:20px; }
-.main-content .badge, .main-content .actions,
-.main-content .meta-row, .main-content .chip,
-.main-content .news-toggle-btn, .main-content .section-head .muted.tiny { font-size:13px; }
-.service-label, .service-content { font-size:16px; }
-#research-map .vlegend-name { font-size:14px; }
-.footer { font-size:13px; }
-@media (max-width:740px) {
-  body { font-size:16px; }
-  body .profile-sidebar h1 { font-size:22px !important; }
-  .masthead .nav a { font-size:14px; }
-  .main-content h2 { font-size:25px; }
-  .main-content h3 { font-size:18px; }
-  .main-content .timeline li { grid-template-columns:82px minmax(0,1fr); }
-  .main-content .timeline .item, .main-content .authors, .main-content .venue { font-size:14px; }
-  .main-content .timeline .date { font-size:12px; }
-  .main-content .pubtitle { font-size:17px; }
-  #research-map .vlegend-name { font-size:12px; }
+<style id="circular-profile-photo">
+body .profile-sidebar .avatar-wrap {
+  width: 270px !important;
+  height: auto !important;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50% !important;
+  border: none !important;
+  padding: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  overflow: hidden;
+}
+body .profile-sidebar .avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50% !important;
+  object-fit: cover;
+  object-position: center 30%;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+@media (min-width:421px) and (max-width:740px) {
+  body .profile-sidebar .hero { grid-template-columns: 190px minmax(0,1fr); }
+  body .profile-sidebar .avatar-wrap { width:190px !important; height:190px !important; }
+}
+@media (max-width:420px) {
+  body .profile-sidebar .avatar-wrap { width:270px !important; height:auto !important; }
 }
 </style>
 </head>
