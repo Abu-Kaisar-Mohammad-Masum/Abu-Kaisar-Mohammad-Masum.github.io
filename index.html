@@ -1108,6 +1108,22 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
 @media(max-width:420px){#research-map .venn-wrap,.venn-wrap{max-width:310px !important;}}
 
 </style>
+<style id="final-refinements">
+/* Final profile and diagram refinements */
+.profile-sidebar .profile-affiliation{font-weight:400!important;color:#626c73;margin:0 0 6px;}
+.profile-sidebar .profile-affiliation-sub{font-weight:400;line-height:1.45;margin-bottom:14px;}
+.profile-sidebar .profile-location{align-items:flex-start;line-height:1.5;}
+.profile-sidebar .profile-location i{margin-top:3px;}
+.profile-sidebar .profile-advisor{color:#626c73;}
+#research-map .venn-wrap svg{overflow:visible;}
+#research-map .vclabel{font-size:12px;}
+#research-map .vclabel-sub{font-size:8px;}
+#research-map .vilabel{font-size:6.7px;}
+#research-map .vcentre{font-size:9px;}
+#research-map .vcentre-sub{font-size:6.5px;}
+@media screen and (min-width:741px){body .masthead{padding-left:308px!important;padding-right:30px!important;}}
+@media screen and (max-width:740px){body .masthead{padding-left:18px!important;padding-right:18px!important;}}
+</style>
 </head>
 
 <body data-layout-version="sidebar-v3">
@@ -1142,10 +1158,11 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
           Ph.D. Candidate | QML | LLMs | HDC
         </p>
 
-        <p class="profile-affiliation">NSF EPSCoR Graduate Research Fellow (Summer)</p>
-        <p class="profile-affiliation-sub">GRA/GTA · University of Louisiana at Lafayette</p>
+        <p class="profile-affiliation">NSF EPSCoR Graduate Research Fellow</p>
+        <p class="profile-affiliation-sub">Graduate Research / Teaching Assistant (GRA/GTA)<br>University of Louisiana at Lafayette</p>
         <div class="links">
-          <div class="profile-location link-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Lafayette, LA, USA</span></div>
+          <div class="profile-location link-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>James R. Oliver Hall, Room 359<br>301 E. Lewis St.<br>Lafayette, LA 70503, USA</span></div>
+          <div class="profile-location profile-advisor"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i><span>Advisor: Dr. Sercan Aygun</span></div>
           <a class="iconlink link-email" href="mailto:c00591145@louisiana.edu?cc=abukaisar24@gmail.com" title="Email (Outlook)">
             <i class="fa-solid fa-envelope"></i>
             <span>c00591145@louisiana.edu</span>
@@ -1159,7 +1176,7 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
             <span>Google Scholar</span>
           </a>
           <a class="iconlink link-cv" href="Abu_Kaisar_Masum_CV.pdf" target="_blank" rel="noreferrer" title="Curriculum Vitae">
-            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+            <svg class="profile-pdf-icon" width="16" height="18" viewBox="0 0 24 26" aria-hidden="true" style="flex:0 0 16px"><path fill="currentColor" d="M4 1h10l6 6v18H4z"/><path fill="none" stroke="#fff" stroke-width="1.3" d="M14 1v7h6"/><text x="12" y="19" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="bold" fill="#fff">PDF</text></svg>
             <span>CV</span>
           </a>
           <a class="iconlink link-linkedin" href="https://www.linkedin.com/in/abukaisar24/" target="_blank" rel="noreferrer" title="LinkedIn">
@@ -1176,36 +1193,11 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
     <!-- ══ ABOUT ══ -->
     <section id="about" class="card">
       <h2>About Me</h2>
-      <p>
-      Abu Kaisar Mohammad Masum is a Ph.D. candidate in Quantum Machine Learning and Emerging Computing at the University of Louisiana at Lafayette, where he also earned an M.S. in Computer Science.
-      He received his B.S. in Computer Science and Engineering from Daffodil International University, Bangladesh. His research has been published in leading venues, including DAC, AAAI, DATE, ISLPED, IEEE TVLSI, IEEE TBME, IEEE TCAD, Nature Portfolio, IEEE Embedded Systems Letters, ISCAS, QCE, ICCD, ICTAI, GLSVLSI, MWSCAS, AAAI Fall Symposium, ARQTEC@HPCA, and WUC@ASPLOS. 
-      In 2025, he was selected as a DAC Young Fellow. Most recently, he was part of the winning team in the NASA Beyond the Algorithm Challenge: Novel Computing Architectures for Flood Analysis, securing a $100K grant for pioneering research integrating Quantum Computing and Hyperdimensional Computing (HDC) for real-world flood analysis.
-
-      </p>
-
-      <div class="two-col">
-        <div>
-          <h3>Affiliation</h3>
-          <ul>
-            <li><b>Role:</b> Graduate Research / Teaching Assistant (GRA/GTA)</li>
-            <li><b>University:</b> University of Louisiana at Lafayette</li>
-            <li><b>Summer Fellowship:</b> NSF EPSCoR Graduate Research Fellow</li>
-            <li><b>Advisor:</b> Dr. Sercan Aygun</li>
-            <li><b>Office:</b> 301 E. Lewis St., James R. Oliver Hall, Room 359, Lafayette, LA 70503, USA</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Professional Memberships</h3>
-          <ul>
-            <li>IEEE</li>
-            <li>IEEE Circuits and Systems Society (CASS)</li>
-            <li>IEEE Council on Electronic Design Automation (CEDA)</li>
-            <li>IEEE Quantum Technical Community</li>
-            <li>AAAI Student Member</li>
-            <li>ACM Student Member</li>
-          </ul>
-        </div>
-      </div>
+      <p>I am a Ph.D. candidate in Computer Science at the University of Louisiana at Lafayette, advised by Dr. Sercan Aygun. My research lies at the intersection of quantum machine learning, hyperdimensional computing (HDC), large language models (LLMs), and hardware-efficient AI. I design algorithms and computing architectures that reduce computational and memory costs while improving robustness and deployability across edge, in-memory, accelerator, and quantum platforms.</p>
+      <p>I earned my M.S. in Computer Science from the University of Louisiana at Lafayette in 2026 and my B.S. in Computer Science and Engineering from Daffodil International University, Bangladesh, in 2020. Before joining UL Lafayette, I worked as a Graduate Research and Teaching Assistant at Florida Institute of Technology and as a Lecturer at Daffodil International University, where I taught artificial intelligence, machine learning, and natural language processing.</p>
+      <p>My research has appeared in DAC, AAAI, DATE, ISLPED, ICTAI, ISCAS, QCE, ICCD, GLSVLSI, MWSCAS, ICMLA, IEEE VIS, IEEE Transactions on Biomedical Engineering (TBME), IEEE Transactions on Very Large Scale Integration Systems (TVLSI), IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), IEEE Embedded Systems Letters, and <i>npj Unconventional Computing</i> (Nature Portfolio). I am also a co-inventor on three U.S. provisional patent applications.</p>
+      <p>In 2025, I was selected as a DAC Young Fellow and was part of the winning team in the NASA Beyond the Algorithm Challenge, which received a $100K project grant to investigate quantum and hyperdimensional computing for flood analysis. I have also contributed to proposal preparation for funded NSF research on memory-centric edge intelligence and quantum-inspired architectures for biomedical data processing. My honors include the Academic Excellence and Leaf Awards from UL Lafayette.</p>
+      <p>Beyond research, I contribute to the academic community through peer review, teaching, and mentoring. I serve as Secretary of the IEEE Computer Society, Lafayette Section (2026–2027), and am a member of IEEE, IEEE Young Professionals, IEEE Circuits and Systems Society (CASS), IEEE Computer Society, IEEE Council on Electronic Design Automation (CEDA), IEEE Quantum Technical Community, ACM, and AAAI.</p>
     </section>
 
     <!-- ══ RESEARCH MAP ══ -->
@@ -1223,7 +1215,7 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
             HW   bot-left    cx=228 cy=368 r=145  → green  #16a34a
             LLM  bot-right   cx=412 cy=368 r=145  → amber  #d97706
         -->
-        <svg viewBox="120 95 400 335" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="124 76 372 360" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <radialGradient id="gQML" cx="50%" cy="50%" r="50%">
               <stop offset="0%" stop-color="#2563eb" stop-opacity=".9"/>
