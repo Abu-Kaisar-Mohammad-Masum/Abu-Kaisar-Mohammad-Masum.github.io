@@ -117,7 +117,26 @@
 </head>
 
 <body>
-  <header class="container header">
+  <header class="site-header" id="top">
+    <div class="container masthead">
+      <a class="site-name" href="#top">Abu Kaisar Mohammad Masum</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="Abu_Kaisar_Masum_CV.pdf" target="_blank" rel="noreferrer">CV</a>
+      <a href="#research-map">Research Map</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#awards">Awards</a>
+      <a href="#experience">Experience</a>
+      <a href="#mentoring">Mentoring</a>
+      <a href="#service">Service</a>
+      <a href="#presentations">Presentations</a>
+    </nav>
+    </div>
+  </header>
+  <div class="container page-layout">
+    <aside class="profile-sidebar" aria-label="Academic profile">
     <div class="hero">
       <div class="avatar-wrap">
         <img class="avatar" src="assets/my_formal.png" alt="Abu Kaisar Mohammad Masum photo" onerror="this.style.display='none'">
@@ -130,27 +149,25 @@
           Ph.D. Candidate • Quantum Machine Learning • LLM • Emerging Computing • Hyperdimensional Computing (HDC)
         </p>
 
+        <p class="profile-affiliation">University of Louisiana at Lafayette</p>
         <div class="links">
-          <a class="iconlink" href="mailto:abukaisar24@gmail.com / c00591145@louisiana.edu" title="Email (Outlook)">
+          <div class="profile-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Lafayette, LA, USA</span></div>
+          <a class="iconlink" href="mailto:c00591145@louisiana.edu?cc=abukaisar24@gmail.com" title="Email (Outlook)">
             <i class="fa-solid fa-envelope"></i>
             <span>c00591145@louisiana.edu</span>
           </a>
-          <span>·</span>
           <a class="iconlink" href="https://github.com/Abu-Kaisar-Mohammad-Masum" target="_blank" rel="noreferrer" title="GitHub">
             <i class="fa-brands fa-github"></i>
             <span>GitHub</span>
           </a>
-          <span>·</span>
           <a class="iconlink" href="https://scholar.google.com/citations?user=B194MGYAAAAJ&hl=en" target="_blank" rel="noreferrer" title="Google Scholar">
             <i class="fa-solid fa-graduation-cap"></i>
             <span>Google Scholar</span>
           </a>
-          <span>·</span>
           <a class="iconlink" href="Abu_Kaisar_Masum_CV.pdf" target="_blank" rel="noreferrer" title="Curriculum Vitae">
             <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
             <span>CV</span>
           </a>
-          <span>·</span>
           <a class="iconlink" href="https://www.linkedin.com/in/abukaisar24/" target="_blank" rel="noreferrer" title="LinkedIn">
             <i class="fa-brands fa-linkedin"></i>
             <span>LinkedIn</span>
@@ -166,27 +183,13 @@
         </div>
       </div>
     </div>
+    </aside>
+    <main class="main-content">
 
-    <nav class="nav">
-      <a href="#about">About</a>
-      <a href="Abu_Kaisar_Masum_CV.pdf" target="_blank" rel="noreferrer">CV</a>
-      <a href="#research-map">Research Map</a>
-      <a href="#news">News</a>
-      <a href="#publications">Publications</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#awards">Awards</a>
-      <a href="#experience">Experience</a>
-      <a href="#mentoring">Mentoring</a>
-      <a href="#service">Service</a>
-      <a href="#presentations">Presentations</a>
-    </nav>
-  </header>
-
-  <main class="container">
 
     <!-- ══ ABOUT ══ -->
     <section id="about" class="card">
-      <h2>👋 About</h2>
+      <h2>About Me</h2>
       <p>
       Abu Kaisar Mohammad Masum is a Ph.D. candidate in Quantum Machine Learning and Emerging Computing at the University of Louisiana at Lafayette, where he also earned an M.S. in Computer Science.
       He received his B.S. in Computer Science and Engineering from Daffodil International University, Bangladesh. His research has been published in leading venues, including DAC, AAAI, DATE, ISLPED, IEEE TVLSI, IEEE TBME, IEEE TCAD, Nature Portfolio, IEEE Embedded Systems Letters, ISCAS, QCE, ICCD, ICTAI, GLSVLSI, MWSCAS, AAAI Fall Symposium, ARQTEC@HPCA, and WUC@ASPLOS. 
@@ -980,7 +983,8 @@
     <footer class="footer">
       <span>© <span id="year"></span> Abu Kaisar Mohammad Masum</span>
     </footer>
-  </main>
+    </main>
+  </div>
 
   <script>
     window.addEventListener("load", () => {
