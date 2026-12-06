@@ -1079,22 +1079,40 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
 .main-content .pubtitle { font-size:16px; }
 .main-content .authors,.main-content .venue { font-size:14px; }
 @media(max-width:1000px){ .masthead {gap:22px;} .site-name {flex-basis:200px;} .page-layout {grid-template-columns:200px minmax(0,1fr);gap:30px;} .main-content .two-col {grid-template-columns:1fr;} }
-@media(max-width:740px){ .container {padding-left:18px;padding-right:18px;} .masthead {flex-direction:column;align-items:flex-start;gap:12px;} .site-name {flex-basis:auto;} .page-layout {display:block;padding-top:24px;} .profile-sidebar {position:static;max-height:none;overflow:visible;margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid #e5e7eb;} .profile-sidebar .hero {display:grid;grid-template-columns:115px minmax(0,1fr);gap:18px;} .profile-sidebar .avatar-wrap {width:115px;height:150px;} .profile-sidebar h1 {font-size:19px;} .main-content h2 {font-size:23px;} }
+@media(max-width:740px){ .container {padding-left:18px;padding-right:18px;} .masthead {flex-direction:column;align-items:flex-start;gap:12px;} .page-layout {display:block;padding-top:24px;} .profile-sidebar {position:static;max-height:none;overflow:visible;margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid #e5e7eb;} .profile-sidebar .hero {display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;} .profile-sidebar .avatar-wrap {width:120px;height:155px;} .profile-sidebar h1 {font-size:19px;} .main-content h2 {font-size:23px;} }
 @media(max-width:420px){ .profile-sidebar .hero {grid-template-columns:1fr;} .main-content .timeline li {grid-template-columns:72px minmax(0,1fr);} }
 @media(prefers-reduced-motion:reduce){ html {scroll-behavior:auto;} .vpulse {animation:none;} }
 
 </style>
 
 <style id="verified-sidebar-layout">
-@media screen and (min-width:741px){body .page-layout{display:grid!important;grid-template-columns:230px minmax(0,1fr)!important;gap:48px!important;max-width:1440px!important;margin:auto!important;padding:36px 30px!important;align-items:start!important}body .profile-sidebar .hero{display:block!important}body .profile-sidebar .hero-text{min-width:0!important}body .profile-sidebar .avatar-wrap{width:180px!important;height:230px!important;border-radius:50%!important}body .profile-sidebar .avatar{border-radius:50%!important}body .profile-sidebar h1{font-size:21px!important}body .profile-sidebar .links{display:flex!important;flex-direction:column!important;align-items:flex-start!important}body .masthead{display:flex!important;align-items:center!important;max-width:1440px!important}body .masthead .nav{border:0!important;margin:0!important}body .main-content{min-width:0!important}}
+@media screen and (min-width:741px){body .page-layout{display:grid!important;grid-template-columns:230px minmax(0,1fr)!important;gap:48px!important;max-width:1440px!important;margin:auto!important;padding:36px 30px!important;align-items:start!important}body .profile-sidebar .hero{display:block!important}body .profile-sidebar .hero-text{min-width:0!important}body .profile-sidebar .avatar-wrap{width:180px!important;height:230px!important;border-radius:50%!important}body .profile-sidebar .avatar{border-radius:50%!important}body .profile-sidebar h1{font-size:21px!important}body .profile-sidebar .links{display:flex!important;flex-direction:column!important;align-items:flex-start!important}body .masthead{display:flex!important;align-items:center!important;justify-content:flex-start!important;max-width:1440px!important}body .masthead .nav{border:0!important;margin:0!important}body .main-content{min-width:0!important}}
+
+.nav-only{width:100%;justify-content:flex-start;}
+.profile-affiliation{font-weight:700;margin:0 0 2px;color:#334155;}
+.profile-affiliation-sub{margin:0 0 12px;color:#64748b;font-size:13px;}
+.profile-sidebar .tags{display:none !important;}
+.link-location{color:#0f766e !important;}
+.link-email{color:#b45309 !important;}
+.link-scholar{color:#6d28d9 !important;}
+.link-cv{color:#b91c1c !important;}
+.link-linkedin{color:#0a66c2 !important;}
+.profile-sidebar .link-location i,
+.profile-sidebar .link-email i,
+.profile-sidebar .link-scholar i,
+.profile-sidebar .link-linkedin i{color:inherit !important;}
+.pdf-badge{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:18px;padding:0 5px;border-radius:4px;background:#b91c1c;color:#fff;font-size:10px;font-weight:700;letter-spacing:.04em;line-height:1;}
+#research-map .venn-wrap,.venn-wrap{max-width:470px !important;}
+@media(max-width:700px){#research-map .venn-wrap,.venn-wrap{max-width:390px !important;}}
+@media(max-width:420px){#research-map .venn-wrap,.venn-wrap{max-width:340px !important;}}
+
 </style>
 </head>
 
 <body data-layout-version="sidebar-v3">
   <header class="site-header" id="top">
     <div class="container masthead">
-      <a class="site-name" href="#top">Abu Kaisar Mohammad Masum</a>
-    <nav class="nav">
+      <nav class="nav nav-only">
       <a href="#about">About</a>
       <a href="Abu_Kaisar_Masum_CV.pdf" target="_blank" rel="noreferrer">CV</a>
       <a href="#research-map">Research Map</a>
@@ -1120,13 +1138,14 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
       <div class="hero-text">
         <h1>Abu Kaisar Mohammad Masum</h1>
         <p class="subtitle">
-          Ph.D. Candidate • Quantum Machine Learning • LLM • Emerging Computing • Hyperdimensional Computing (HDC)
+          Ph.D. Candidate | QML | LLMs | HDC
         </p>
 
-        <p class="profile-affiliation">University of Louisiana at Lafayette</p>
+        <p class="profile-affiliation">NSF EPSCoR Graduate Research Fellow</p>
+        <p class="profile-affiliation-sub">University of Louisiana at Lafayette</p>
         <div class="links">
-          <div class="profile-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Lafayette, LA, USA</span></div>
-          <a class="iconlink" href="mailto:c00591145@louisiana.edu?cc=abukaisar24@gmail.com" title="Email (Outlook)">
+          <div class="profile-location link-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Lafayette, LA, USA</span></div>
+          <a class="iconlink link-email" href="mailto:c00591145@louisiana.edu?cc=abukaisar24@gmail.com" title="Email (Outlook)">
             <i class="fa-solid fa-envelope"></i>
             <span>c00591145@louisiana.edu</span>
           </a>
@@ -1134,26 +1153,18 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
             <i class="fa-brands fa-github"></i>
             <span>GitHub</span>
           </a>
-          <a class="iconlink" href="https://scholar.google.com/citations?user=B194MGYAAAAJ&hl=en" target="_blank" rel="noreferrer" title="Google Scholar">
+          <a class="iconlink link-scholar" href="https://scholar.google.com/citations?user=B194MGYAAAAJ&hl=en" target="_blank" rel="noreferrer" title="Google Scholar">
             <i class="fa-solid fa-graduation-cap"></i>
             <span>Google Scholar</span>
           </a>
-          <a class="iconlink" href="Abu_Kaisar_Masum_CV.pdf" target="_blank" rel="noreferrer" title="Curriculum Vitae">
-            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+          <a class="iconlink link-cv" href="Abu_Kaisar_Masum_CV.pdf" target="_blank" rel="noreferrer" title="Curriculum Vitae">
+            <span class="pdf-badge" aria-hidden="true">PDF</span>
             <span>CV</span>
           </a>
-          <a class="iconlink" href="https://www.linkedin.com/in/abukaisar24/" target="_blank" rel="noreferrer" title="LinkedIn">
+          <a class="iconlink link-linkedin" href="https://www.linkedin.com/in/abukaisar24/" target="_blank" rel="noreferrer" title="LinkedIn">
             <i class="fa-brands fa-linkedin"></i>
             <span>LinkedIn</span>
           </a>
-        </div>
-
-        <div class="tags">
-          <span class="tag">Quantum ML</span>
-          <span class="tag">HDC / VSA</span>
-          <span class="tag">Hardware-Efficient AI</span>
-          <span class="tag">Edge Inference</span>
-          <span class="tag">LLM Benchmarking</span>
         </div>
       </div>
     </div>
@@ -1175,7 +1186,7 @@ body { font-size:16px; line-height:1.58; color:var(--text); }
         <div>
           <h3>Affiliation</h3>
           <ul>
-            <li><b>Role:</b> Graduate Teaching / Research Assistant (GTA/GRA)</li>
+            <li><b>Role:</b> NSF EPSCoR Graduate Research Fellow</li>
             <li><b>University:</b> University of Louisiana at Lafayette</li>
             <li><b>Advisor:</b> Dr. Sercan Aygun</li>
             <li><b>Office:</b> 301 E. Lewis St., James R. Oliver Hall, Room 359, Lafayette, LA 70503, USA</li>
